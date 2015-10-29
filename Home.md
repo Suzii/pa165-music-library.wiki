@@ -17,4 +17,7 @@ Let us introduce you the Music Library used for managing songs. Each **song** ha
 ![Use case diagram](https://raw.githubusercontent.com/Suzii/pa165-music-library/master/Use%20Case%20Diagram1.jpg)
 
 ## Project milestones
-1. Entities, DAO, Unit tests
+1. [Entities, DAO, Unit tests](https://github.com/Suzii/pa165-music-library/wiki/1st-checkpoint)
+2. TBC
+3. TBC
+4. TBC
