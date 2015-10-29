@@ -1,4 +1,4 @@
-## 1st checkpoint
+**Deadline: ** 30 Nov 2015
 
 Point of this checkpoint was to create github repo, agree on DB schema and define use cases for the application.
 
